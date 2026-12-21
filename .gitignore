@@ -22,6 +22,7 @@ build/
 crash.log
 *.tfvars
 !*.tfvars.example
+backend.hcl
 
 # Node / web
 node_modules/
