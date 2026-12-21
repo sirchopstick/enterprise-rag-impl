@@ -1,0 +1,3 @@
+# Copy to backend.hcl (gitignored) and fill the real bucket from the bootstrap output.
+#   terraform init -backend-config=backend.hcl
+bucket = "enterprise-rag-tfstate-apne1-<ACCOUNT_ID>"
